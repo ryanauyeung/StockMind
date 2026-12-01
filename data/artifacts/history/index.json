@@ -3,6 +3,33 @@
   "source": "git backfill of cards_*.json unique asof (latest commit per asof)",
   "asofs": [
     {
+      "asof": "2026-12-01",
+      "generated_at_utc": "2026-12-01T22:43:16Z",
+      "families": {
+        "shared": {
+          "file": "history/2026-12-01/cards_shared.json",
+          "n_cards": 100,
+          "n_long": 1,
+          "n_short": 55,
+          "n_flat": 44
+        },
+        "sector": {
+          "file": "history/2026-12-01/cards_sector.json",
+          "n_cards": 100,
+          "n_long": 8,
+          "n_short": 48,
+          "n_flat": 44
+        },
+        "stock": {
+          "file": "history/2026-12-01/cards_stock.json",
+          "n_cards": 100,
+          "n_long": 17,
+          "n_short": 33,
+          "n_flat": 50
+        }
+      }
+    },
+    {
       "asof": "2026-11-27",
       "generated_at_utc": "2026-11-29T19:59:16Z",
       "families": {
