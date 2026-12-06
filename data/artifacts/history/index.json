@@ -4,28 +4,28 @@
   "asofs": [
     {
       "asof": "2026-12-04",
-      "generated_at_utc": "2026-12-05T13:26:23Z",
+      "generated_at_utc": "2026-12-06T20:25:29Z",
       "families": {
         "shared": {
           "file": "history/2026-12-04/cards_shared.json",
           "n_cards": 100,
-          "n_long": 4,
-          "n_short": 58,
-          "n_flat": 38
+          "n_long": 0,
+          "n_short": 61,
+          "n_flat": 39
         },
         "sector": {
           "file": "history/2026-12-04/cards_sector.json",
           "n_cards": 100,
-          "n_long": 17,
-          "n_short": 44,
-          "n_flat": 39
+          "n_long": 11,
+          "n_short": 49,
+          "n_flat": 40
         },
         "stock": {
           "file": "history/2026-12-04/cards_stock.json",
           "n_cards": 100,
-          "n_long": 23,
-          "n_short": 33,
-          "n_flat": 44
+          "n_long": 19,
+          "n_short": 36,
+          "n_flat": 45
         }
       }
     },
