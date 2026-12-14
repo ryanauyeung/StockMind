@@ -192,10 +192,10 @@
   "primary_family": "shared",
   "data": {
     "tickers": 517,
-    "rows": 502279,
+    "rows": 504854,
     "min_date": "2023-01-03",
-    "max_date": "2026-12-04",
-    "days_median": 985
+    "max_date": "2026-12-11",
+    "days_median": 990
   },
   "scoreboard_headline": {
     "shared": {
