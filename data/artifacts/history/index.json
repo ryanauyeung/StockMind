@@ -4,7 +4,7 @@
   "asofs": [
     {
       "asof": "2026-12-18",
-      "generated_at_utc": "2026-12-19T10:08:18Z",
+      "generated_at_utc": "2026-12-20T17:09:15Z",
       "families": {
         "shared": {
           "file": "history/2026-12-18/cards_shared.json",
@@ -23,9 +23,9 @@
         "stock": {
           "file": "history/2026-12-18/cards_stock.json",
           "n_cards": 100,
-          "n_long": 11,
-          "n_short": 54,
-          "n_flat": 35
+          "n_long": 14,
+          "n_short": 50,
+          "n_flat": 36
         }
       }
     },
